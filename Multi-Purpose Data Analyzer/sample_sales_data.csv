@@ -1,0 +1,21 @@
+date,region,category,product,customer,units,unitPrice
+2025-01-05,North,Electronics,Laptop,Aarav Sharma,4,52000
+2025-01-08,South,Fashion,Jacket,Priya Verma,7,2400
+2025-01-10,West,Home,Mixer,Rohit Jain,6,3800
+2025-01-12,East,Electronics,Phone,Neha Singh,10,18000
+2025-01-14,North,Beauty,Skincare Kit,Ananya Gupta,8,1600
+2025-01-18,South,Electronics,Tablet,Vikas Rao,5,26000
+2025-01-21,West,Fashion,Sneakers,Karan Patel,11,3200
+2025-01-26,East,Home,Cookware Set,Sana Ali,4,5600
+2025-02-02,North,Electronics,Smartwatch,Ishita Mehta,9,7000
+2025-02-05,South,Beauty,Perfume,Rahul Das,12,2100
+2025-02-09,West,Home,Vacuum Cleaner,Mehul Shah,3,14500
+2025-02-12,East,Fashion,Handbag,Pooja Kapoor,6,4200
+2025-02-15,North,Electronics,Headphones,Yash Bansal,15,3500
+2025-02-18,South,Home,Air Fryer,Komal Nair,5,9200
+2025-02-21,West,Beauty,Makeup Set,Riya Soni,7,2800
+2025-02-25,East,Electronics,Monitor,Aditya Roy,4,15500
+2025-03-02,North,Fashion,T-Shirt,Simran Kaur,20,900
+2025-03-06,South,Electronics,Camera,Dev Malhotra,2,47000
+2025-03-10,West,Home,Blender,Tanvi Desai,9,2600
+2025-03-15,East,Beauty,Hair Dryer,Nidhi Arora,6,2300
